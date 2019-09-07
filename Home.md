@@ -1,0 +1,1 @@
+Welcome to the Spots wiki!Hello Bug Hunter... Takeovered... !!
